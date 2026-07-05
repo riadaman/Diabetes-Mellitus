@@ -1,0 +1,41 @@
+
+========== TRAINING SUMMARY ==========
+Dataset rows after feature engineering: 40140
+Training rows: 30105
+Testing rows: 10035
+Number of features: 22
+
+========== 30-MINUTE FORECAST PERFORMANCE ==========
+MAE  : 9.21 mg/dL
+RMSE : 12.06 mg/dL
+MARD : 5.62%
+
+========== RISK CLASS CONFUSION MATRIX ==========
+Labels: LOW, NORMAL, HIGH
+[[  14    1    0]
+ [   5 7705  184]
+ [   0  453 1673]]
+
+========== RISK CLASSIFICATION REPORT ==========
+              precision    recall  f1-score   support
+
+         LOW       0.74      0.93      0.82        15
+      NORMAL       0.94      0.98      0.96      7894
+        HIGH       0.90      0.79      0.84      2126
+
+    accuracy                           0.94     10035
+   macro avg       0.86      0.90      0.87     10035
+weighted avg       0.93      0.94      0.93     10035
+
+
+========== EXAMPLE REAL-TIME DECISION ==========
+Current glucose: 96.8 mg/dL
+Predicted glucose in 30 minutes: 97.3 mg/dL
+Risk label: NORMAL
+System message: Glucose is predicted to remain in the normal range.
+
+Saved files:
+- training_outputs/glucose_prediction_random_forest_model.pkl
+- training_outputs/glucose_prediction_test_results.csv
+- training_outputs/forecast_trace.png
+- training_outputs/actual_vs_predicted.png
